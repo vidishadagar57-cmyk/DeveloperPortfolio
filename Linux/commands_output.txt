@@ -1,0 +1,55 @@
+total 88
+drwxr-x--- 11 vidisha vidisha  4096 Nov 28 01:50 .
+drwxr-xr-x  3 root    root     4096 Oct  7 04:20 ..
+-rw-------  1 vidisha vidisha 20183 Nov 25 20:49 .bash_history
+-rw-r--r--  1 vidisha vidisha   220 Oct  7 04:20 .bash_logout
+-rw-r--r--  1 vidisha vidisha  3771 Oct  7 04:20 .bashrc
+drwxr-x---  4 vidisha vidisha  4096 Oct  7 04:22 .cache
+drwxr-x---  4 vidisha vidisha  4096 Oct 21 04:49 .config
+-rw-r--r--  1 vidisha vidisha   101 Nov 14 04:22 .gitconfig
+drwxr-xr-x  2 vidisha vidisha  4096 Oct  7 04:22 .landscape
+-rw-------  1 vidisha vidisha    20 Nov 25 19:56 .lesshst
+drwx------  3 vidisha vidisha  4096 Nov  4 04:38 .local
+-rw-r--r--  1 vidisha vidisha     0 Nov 28 01:37 .motd_shown
+-rw-r--r--  1 vidisha vidisha   807 Oct  7 04:20 .profile
+drwxr-xr-x  8 vidisha vidisha  4096 Nov 28 01:53 DeveloperPortfolio
+drwxr-xr-x  2 vidisha vidisha  4096 Nov  4 14:58 cse103_backups
+drwxr-xr-x  4 vidisha vidisha  4096 Nov 14 04:23 cse103_lab
+drwxr-xr-x  3 vidisha vidisha  4096 Nov 25 19:31 developer-portfolio
+drwx------  3 vidisha vidisha  4096 Nov 25 19:07 snap
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root           1  0.0  0.1  24216 15476 ?        Ss   01:37   0:00 /sbin/init
+root           2  0.0  0.0   3820  2528 hvc0     Sl+  01:37   0:00 /init
+root           3  0.0  0.0   3680  2224 hvc0     S+   01:37   0:00 init-watcher
+root           7  0.0  0.0   3820  2292 hvc0     Sl+  01:37   0:00 plan9 --control-socket 7 --log-level 4 --server-fd 8 --pipe-fd 10 --log-truncate
+root          47  0.0  0.2  50648 17228 ?        S<s  01:37   0:00 /usr/lib/systemd/systemd-journald
+systemd+      64  0.0  0.1  22416 14456 ?        Ss   01:37   0:00 /usr/lib/systemd/systemd-resolved
+root          83  0.0  0.1  35132 12392 ?        Ss   01:37   0:00 /usr/lib/systemd/systemd-udevd
+root         163  0.0  0.0 159216  1876 ?        Ssl  01:37   0:00 snapfuse /var/lib/snapd/snaps/core18_3267.snap /snap/core18/3267 -o ro,nodev,allow_other,suid
+root         164  0.0  0.0 159348  1936 ?        Ssl  01:37   0:00 snapfuse /var/lib/snapd/snaps/postman_360.snap /snap/postman/360 -o ro,nodev,allow_other,suid
+Filesystem      Size  Used Avail Use% Mounted on
+none            3.8G     0  3.8G   0% /usr/lib/modules/6.18.58.1-microsoft-standard-WSL2
+/dev/sdb         97M   97M     0 100% /usr/src/linux-headers-6.18.58.1-microsoft-standard-WSL2
+none            3.8G  4.0K  3.8G   1% /mnt/wsl
+drivers         476G  102G  375G  22% /usr/lib/wsl/drivers
+/dev/sdd       1007G  1.9G  954G   1% /
+none            3.8G   36K  3.8G   1% /mnt/wslg
+none            3.8G     0  3.8G   0% /usr/lib/wsl/lib
+rootfs          3.8G  3.4M  3.8G   1% /init
+none            3.8G  828K  3.8G   1% /run
+none            3.8G     0  3.8G   0% /run/lock
+none            3.8G     0  3.8G   0% /run/shm
+none            3.8G  100K  3.8G   1% /mnt/wslg/versions.txt
+none            3.8G  100K  3.8G   1% /mnt/wslg/doc
+C:\             476G  102G  375G  22% /mnt/c
+none            1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+tmpfs           3.8G     0  3.8G   0% /tmp
+none            1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
+snapfuse         56M   56M     0 100% /snap/core18/3267
+snapfuse        175M  175M     0 100% /snap/postman/360
+snapfuse         33M   33M     0 100% /snap/snapd/28332
+none            1.0M     0  1.0M   0% /run/credentials/getty@tty1.service
+tmpfs           762M   12K  762M   1% /run/user/1000
+               total        used        free      shared  buff/cache   available
+Mem:           7.4Gi       566Mi       6.7Gi       4.4Mi       313Mi       6.9Gi
+Swap:          2.0Gi          0B       2.0Gi
