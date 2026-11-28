@@ -1,0 +1,23 @@
+=========================================
+      System Information Report
+=========================================
+Name       : Your Name
+Roll Number: Your Roll Number
+Date       : Sat Nov 28 02:06:10 UTC 2026
+
+CPU Information
+Model name:                              AMD Ryzen 5 7530U with Radeon Graphics
+CPU(s):                                  12
+
+Memory Information
+Total Memory: 7.4Gi Used Memory: 568Mi
+
+Top 3 Processes by CPU Usage
+    PID COMMAND         %CPU
+    167 snapfuse         0.0
+     83 systemd-udevd    0.0
+      1 systemd          0.0
+
+=========================================
+Report generated successfully.
+=========================================
